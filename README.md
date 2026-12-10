@@ -1,6 +1,7 @@
 
 ## ᴛᴀᴋᴇ ᴀ ʟᴏᴏᴋ ᴛᴏ ᴛʜᴇ ꜱᴋʏ ᴊᴜꜱᴛ ʙᴇꜰᴏʀᴇ ʏᴏᴜ ᴅɪᴇ ... ɪᴛ'ꜱ ᴛʜᴇ ʟᴀꜱᴛ ᴛɪᴍᴇ ʏᴏᴜ ᴡɪʟʟ
-<img width="736" height="276" alt="86f4c8efea0e3ef9fab7ef600c944cb8" src="https://github.com/user-attachments/assets/05706a87-2a36-431b-8de1-32d98463eb41" />
+
+<img width="640" height="414" alt="2a9c9bdaa5193dbcb08e0f393623869c" src="https://github.com/user-attachments/assets/ca019cbf-d0e9-41de-8bb6-e2dff6f3c88b" />
 
 ### Hello, I'm Rowan!
 
