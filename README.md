@@ -9,6 +9,7 @@
 
 ###### C+H always welcome ━━ Feel free to interact w/ me!
 
-<img width="422" height="263" alt="eridan-homestuck" src="https://github.com/user-attachments/assets/03609eca-36ba-4c2a-bbe1-6c04c115ebc7" />
+<img width="1600" height="730" alt="download (12)" src="https://github.com/user-attachments/assets/7af2d7e6-4ca1-4ce9-84bc-f510a0a2a010" />
+
 
 ###### [Strawpage](https://rowywow.straw.page) ⋆ [Atabook](https://rowywow.atabook.org/) ⋆ [Prns](https://en.pronouns.page/@rowywow) ⋆ [carrd](
