@@ -13,5 +13,3 @@
 
 
 ###### [Strawpage](https://rowywow.straw.page) ⋆ [Atabook](https://rowywow.atabook.org/) ⋆ [Prns](https://en.pronouns.page/@rowywow) ⋆ [carrd](
-
-<img width="457" height="200" alt="download (11)" src="https://github.com/user-attachments/assets/1c45cf60-492e-4189-ac66-cb9ae6e5e1f7" />
