@@ -12,4 +12,4 @@
 <img width="1600" height="730" alt="download (12)" src="https://github.com/user-attachments/assets/7af2d7e6-4ca1-4ce9-84bc-f510a0a2a010" />
 
 
-###### [Strawpage](https://rowywow.straw.page) ⋆ [Atabook](https://rowywow.atabook.org/) ⋆ [Prns](https://en.pronouns.page/@rowywow) ⋆ [carrd](
+###### [Strawpage](https://rowywow.straw.page) ⋆ [Atabook](https://rowywow.atabook.org/) ⋆ [Prns](https://en.pronouns.page/@rowywow) 
