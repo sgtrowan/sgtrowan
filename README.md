@@ -8,6 +8,7 @@
 ### Hello, I'm Rowan!
 
 ###### C+H always welcome ━━ Feel free to interact w/ me!
+
 <img width="422" height="263" alt="eridan-homestuck" src="https://github.com/user-attachments/assets/03609eca-36ba-4c2a-bbe1-6c04c115ebc7" />
 
 ###### [Strawpage](https://rowywow.straw.page) ⋆ [Atabook](https://rowywow.atabook.org/) ⋆ [Prns](https://en.pronouns.page/@rowywow) ⋆ [carrd](
