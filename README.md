@@ -8,6 +8,7 @@
 ### Hello, I'm Rowan!
 
 ###### C+H always welcome ━━ Feel free to interact w/ me!
+I block freely
 
 <img width="1600" height="730" alt="download (12)" src="https://github.com/user-attachments/assets/7af2d7e6-4ca1-4ce9-84bc-f510a0a2a010" />
 
